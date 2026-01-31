@@ -1,0 +1,5 @@
+{
+  "name": "Textbook Hunter",
+  "description": "An intelligent library search engine powered by Gemini that finds and facilitates downloads of public domain textbooks from Internet Archive and Project Gutenberg.",
+  "requestFramePermissions": []
+}
